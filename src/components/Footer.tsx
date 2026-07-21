@@ -110,7 +110,7 @@ export function Footer() {
                 </a>
               </li>
               <li>
-                <a href={`mailto:${siteConfig.email}`} className="flex items-start gap-3 hover:text-orange-400 transition-colors group">
+                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=w.mihreteabmelese@gmail.com" target="_blank" rel="noopener noreferrer" className="flex items-start gap-3 hover:text-orange-400 transition-colors group">
                   <svg className="w-5 h-5 mt-0.5 text-white/30 group-hover:text-orange-400 transition-colors" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" /></svg>
                   <div>
                     <p className="font-medium text-white/80">Email</p>
