@@ -305,7 +305,7 @@ export function Pricing({ onOpenModal }: { onOpenModal: (packageName: string) =>
   const professionalFeatures = [
     "🎁 FREE .com Domain (1 Year)",
     "✅ Domain Registration & Configuration",
-    "✅ Professional Business Email (info@yourbusiness.com)",
+    "✅ Professional Business Email (w.mihreteabmelese@gmail.com)",
     "✅ Up to 10 Pages",
     "✅ Google Analytics Setup",
     "✅ Blog Functionality",

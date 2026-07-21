@@ -466,7 +466,7 @@ async function startServer() {
         name: "Long company name support",
         method: "POST",
         headers: { "user-agent": "Mozilla/5.0", "origin": TRUSTED_ORIGINS[0], "x-is-self-test": "true" },
-        body: { name: "Hana", company: "Ethiopian Specialty Coffee Exporters and Organic Farms Development Union", phone: "+251911000000", username: "hana_coffee", requirement: "E-commerce Exporter Web" },
+        body: { name: "Hana", company: "Ethiopian Specialty Coffee Exporters and Organic Farms Development Union", phone: "+251713861428", username: "hana_coffee", requirement: "E-commerce Exporter Web" },
         expectedStatus: 200,
         expectedSuccess: true
       },
