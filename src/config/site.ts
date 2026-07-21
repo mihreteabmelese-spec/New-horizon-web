@@ -1,6 +1,7 @@
 export const siteConfig = {
   phone: "+251713861428",
   whatsapp: "https://wa.me/0940214828",
+  whatsappNumber: "0940214828",
   telegram: "https://t.me/Horizon_web",
   email: "w.mihreteabmelese@gmail.com",
   location: "Addis Ababa, Ethiopia",
