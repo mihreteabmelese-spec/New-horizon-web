@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { motion } from 'motion/react';
+import { motion } from 'framer-motion';
 
 export function ProjectModal({ isOpen, onClose, initialPackage = 'Starter' }: { isOpen: boolean; onClose: () => void; initialPackage?: string }) {
   const [formData, setFormData] = useState({
@@ -108,11 +108,12 @@ export function ProjectModal({ isOpen, onClose, initialPackage = 'Starter' }: { 
       };
 
       const endpoint = (import.meta as any).env.VITE_WORKER_URL || '/api/contact';
-      const res = await fetch(endpoint, {
+      const fetchWithTimeout = (await import('../utils/fetchWithTimeout')).fetchWithTimeout;
+      const res = await fetchWithTimeout(endpoint, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(payload)
-      });
+      }, 8000);
       
       let data: any = {};
       const responseText = await res.text();

@@ -91,16 +91,7 @@ body {
 
 /* Premium Ambient Glows & Interactive Styles */
 @media (hover: hover) {
-  html, body {
-    cursor: none;
-  }
-  
-  /* Hide standard cursor only on hover-capable devices to display the custom glowing pointer */
-  a, button, .btn, .interactive-card, .tech-badge, [role="button"], input, select, textarea, .cursor-pointer, .group-magnetic {
-    cursor: none !important;
-  }
-
-  /* Transition timings for elegant atmospheric hover glows */
+  /* Keep the native cursor visible at all times while preserving hover transitions */
   button, .btn, a.inline-flex, .tech-badge, .interactive-card, .group-magnetic {
     transition: box-shadow 0.4s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.4s cubic-bezier(0.16, 1, 0.3, 1), transform 0.4s cubic-bezier(0.16, 1, 0.3, 1) !important;
   }

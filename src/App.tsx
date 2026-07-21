@@ -14,7 +14,7 @@ import DynamicGlobe from './components/DynamicGlobe';
 import { CardUnderlayEffects, VisionCard, CodingKnowledgeCard } from './components/GlobeDecorations';
 
 import { Diamond, TrendingUp, Handshake, Layers, Laptop, Search, Zap, Award, Star, CheckCircle } from 'lucide-react';
-import { motion } from 'motion/react';
+import { motion } from 'framer-motion';
 
 // --- Premium Desktop-Only Decorative Components ---
 

@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react';
-import { motion, AnimatePresence } from 'motion/react';
+import { motion, AnimatePresence } from 'framer-motion';
 
 interface CurrencyOption {
   code: string;
@@ -191,8 +191,9 @@ export function Pricing({ onOpenModal }: { onOpenModal: (packageName: string) =>
           }
         }
 
-        const res = await fetch('https://open.er-api.com/v6/latest/ETB');
-        if (res.ok) {
+        const fetchWithTimeout = (await import('../utils/fetchWithTimeout')).fetchWithTimeout;
+        const res = await fetchWithTimeout('https://open.er-api.com/v6/latest/ETB');
+        if (res && res.ok) {
           const data = await res.json();
           if (data && data.rates) {
             const filteredRates: { [key: string]: number } = {};
@@ -235,8 +236,9 @@ export function Pricing({ onOpenModal }: { onOpenModal: (packageName: string) =>
       if (hasDetected || hasExplicitChoice) return;
 
       try {
-        const res = await fetch('https://ipapi.co/json/');
-        if (res.ok) {
+        const fetchWithTimeout = (await import('../utils/fetchWithTimeout')).fetchWithTimeout;
+        const res = await fetchWithTimeout('https://ipapi.co/json/');
+        if (res && res.ok) {
           const data = await res.json();
           let detectedCurrency = 'ETB';
           

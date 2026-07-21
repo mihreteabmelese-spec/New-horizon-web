@@ -1,4 +1,4 @@
-import { motion } from 'motion/react';
+import { motion } from 'framer-motion';
 import { Lightbulb, TrendingUp, Award, Code, Terminal, Cpu } from 'lucide-react';
 
 /**

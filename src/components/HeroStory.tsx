@@ -1,5 +1,5 @@
 import React from 'react';
-import { motion } from 'motion/react';
+import { motion } from 'framer-motion';
 
 const Typewriter = ({ text, delay, duration, className }: { text: string, delay: number, duration: number, className?: string }) => {
   const words = text.split(" ");
