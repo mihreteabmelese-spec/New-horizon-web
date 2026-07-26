@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "horizon-web-development",
+  "name": "horizonweb",
   "main": "cloudflare-worker/index.ts",
   "compatibility_date": "2024-04-03",
   "assets": {
