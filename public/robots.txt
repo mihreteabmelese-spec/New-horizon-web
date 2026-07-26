@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://horizonweb.horizonweb.workers.dev/sitemap.xml
